@@ -1,0 +1,12 @@
+{
+  "format": 4,
+  "name": "stremio-compose",
+  "description": "Self-hosted Stremio streaming server in Docker, served as trusted HTTPS over Tailscale",
+  "topics": [
+    "docker-compose",
+    "self-hosted",
+    "streaming",
+    "stremio",
+    "tailscale"
+  ]
+}
