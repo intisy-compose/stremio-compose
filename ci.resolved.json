@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "from": "2d75db8342b0f62db359d07d11e0d8e337115b98c7a168391899f2981afd93a5",
+  "jobs": {
+    "stack": {
+      "run": [
+        ["cmake","-P",{"source":"shared/stack.cmake"},"stremio-compose"]
+      ],
+      "minutes": 15,
+      "tools": {
+        "cmake": "4.4.4"
+      }
+    },
+    "readme": {
+      "run": [
+        ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","intisy-compose/stremio-compose","--output","README.md"]
+      ],
+      "writes": [
+        "README.md"
+      ],
+      "minutes": 10,
+      "tools": {
+        "node": "24.23.0"
+      }
+    }
+  }
+}
